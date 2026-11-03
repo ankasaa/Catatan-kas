@@ -13,8 +13,8 @@
 /vendor
 .DS_Store
 .env
-.env.backup
-.env.production
+.env.*
+!.env.example
 .phpactor.json
 .phpunit.result.cache
 Homestead.json
@@ -41,3 +41,9 @@ yarn-error.log
 /CLAUDE.md
 /boost.json
 /opencode.jsonc
+
+# Database dumps and local database files tidak boleh masuk repo publik
+/database/*.sqlite
+/database/*.sqlite-journal
+/database/*.sql
+*.dump
